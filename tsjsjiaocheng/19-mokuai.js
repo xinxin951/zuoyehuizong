@@ -1,0 +1,8 @@
+import { Circle, Triangle } from "./19-mokuai-shapes";
+console.log("=======19 模块========");
+function drawAllShapes(shape) {
+    shape.draw();
+}
+drawAllShapes(new Circle());
+drawAllShapes(new Triangle());
+console.log("=======19 模块========");
